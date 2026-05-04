@@ -18,7 +18,7 @@ export default function Hero() {
 
           <div>
             <p className="text-sm uppercase tracking-[0.35em] text-gray-400 mb-3">
-              Hi I am
+              Hi, I'm
             </p>
             <h1 className="text-5xl sm:text-6xl font-semibold tracking-tight text-white leading-tight">
               Hasibur Rahman Saju
